@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="fr"><head>
+9<!DOCTYPE html><html lang="fr"><head>
  <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#0A0A6B">
  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SALIOU REK EEK</title>
@@ -500,4 +500,10 @@ setInterval(chk,60000);addEventListener('online',chk);document.addEventListener(
 /*ENDSB*/
 $('#lh').style.display=DB.users.some(x=>x.login=='admin'&&x.ph&&hp('1234',x.salt)==x.ph)?'':'none';
 if(me().id){$('#lg').style.display='none';boot();chk()}
-</script></body></html>
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js');
+}
+</script>
+</body></html>
