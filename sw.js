@@ -1,4 +1,4 @@
-const CACHE = "saliou-rek-v2";
+const CACHE = "saliou-rek-v3";
 const FILES = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", (e) => {
